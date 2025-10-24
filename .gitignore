@@ -1,0 +1,47 @@
+# ---------------------------
+# IntelliJ IDEA
+# ---------------------------
+.idea/
+*.iml
+out/
+# mantém pastas src/main/out e src/test/out (não rastreia subpastas out)
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# ---------------------------
+# Eclipse
+# ---------------------------
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# ---------------------------
+# NetBeans
+# ---------------------------
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ---------------------------
+# VS Code
+# ---------------------------
+.vscode/
+
+# ---------------------------
+# Sistema
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Outros arquivos temporários
+# ---------------------------
+*.log
+*.tmp
